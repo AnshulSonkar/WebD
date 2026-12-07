@@ -108,11 +108,11 @@
 //   canvas.width = innerWidth;
 //   canvas.height = innerHeight;
 // });
-const scene = document.querySelector('.scene');
+// const scene = document.querySelector('.scene');
 
-document.addEventListener('mousemove', (e) => {
-  const x = (e.clientX / window.innerWidth - 0.5) * 20;
-  const y = (e.clientY / window.innerHeight - 0.5) * 20;
+// document.addEventListener('mousemove', (e) => {
+//   const x = (e.clientX / window.innerWidth - 0.5) * 20;
+//   const y = (e.clientY / window.innerHeight - 0.5) * 20;
 
-  scene.style.transform = `rotateX(${ -y }deg) rotateY(${ x }deg)`;
-});
+//   scene.style.transform = `rotateX(${ -y }deg) rotateY(${ x }deg)`;
+// });
