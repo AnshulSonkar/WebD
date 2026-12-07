@@ -239,7 +239,7 @@ canvas {
 
 /* creative core topic */
 
-* {
+/* * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -255,14 +255,14 @@ body {
   font-family: system-ui;
 }
 
-/* Main Scene */
+/* Main Scene //
 .scene {
   position: relative;
   width: 300px;
   height: 300px;
 }
 
-/* Core */
+/* Core //
 .core {
   position: absolute;
   inset: 0;
@@ -275,7 +275,7 @@ body {
   animation: pulse 2.5s ease-in-out infinite;
 }
 
-/* Rings */
+/* Rings //
 .ring {
   position: absolute;
   inset: 0;
@@ -303,7 +303,7 @@ body {
   animation: spin 20s linear infinite;
 }
 
-/* Label */
+/* Label //
 .label {
   position: absolute;
   bottom: -60px;
@@ -315,7 +315,7 @@ body {
   opacity: 0.8;
 }
 
-/* Animations */
+/* Animations //
 @keyframes spin {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
@@ -335,7 +335,7 @@ body {
     transform: scale(1.15);
     box-shadow: 0 0 70px #38bdf8;
   }
-}
+} */
 
 
 
