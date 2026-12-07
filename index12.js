@@ -59,6 +59,7 @@ window.addEventListener('scroll', () => {
 
 /*intelligent interface */
 
+
 const glow = document.querySelector(".cursor-glow");
 const title = document.getElementById("mainTitle");
 const subtitle = document.getElementById("subtitle");

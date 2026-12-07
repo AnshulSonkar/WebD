@@ -283,6 +283,14 @@ body {
 
 
 /* intelligent interface  */
+body {
+    height: 100vh;
+    position: relative;
+    isolation: isolate;
+    background: linear-gradient(135deg, #0f0f1a, #12122a, #0e1c2f);
+    overflow: hidden;
+    color: white;
+}
 
 * {
   margin: 0;
