@@ -1,3 +1,83 @@
+/* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Animated background */
+/* .background {
+    height: 100vh;
+    background: linear-gradient(120deg, #020617, #0f172a, #020617);
+    background-size: 300% 300%;
+    animation: bgMove 10s infinite alternate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+/* Floating orbs //
+.orb {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: #3b82f6;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.6;
+    animation: float 8s infinite alternate;
+}
+
+.orb.small {
+    width: 200px;
+    height: 200px;
+    background: #22d3ee;
+    animation-delay: 2s;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120px); }
+} */
+
+/* Glass card 
+.glass-card {
+    width: 300px;
+    height: 220px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    text-align: center;
+    padding-top: 60px;
+    position: relative;
+    z-index: 2;
+} */ 
+
+/* Rotating neon ring
+.ring {
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    right: -15px;
+    bottom: -15px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    border-top: 3px solid #3b82f6;
+    animation: spin 4s linear infinite;
+} */
+
+
+/* Advanced UI */
+/* Rotating neon ring */
 * {
     margin: 0;
     padding: 0;
@@ -61,23 +141,6 @@
     position: relative;
     z-index: 2;
 }
-
-/* Rotating neon ring
-.ring {
-    position: absolute;
-    top: -15px;
-    left: -15px;
-    right: -15px;
-    bottom: -15px;
-    border-radius: 50%;
-    border: 3px solid transparent;
-    border-top: 3px solid #3b82f6;
-    animation: spin 4s linear infinite;
-} */
-
-
-/* Advanced UI */
-/* Rotating neon ring */
 .ring {
     position: absolute;
     top: -15px;
