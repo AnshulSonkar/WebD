@@ -76,16 +76,18 @@
 } */
 
 
+
+
 /* Advanced UI */
 /* Rotating neon ring */
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* Animated background */
+/* Animated background //
 .background {
     height: 100vh;
     background: linear-gradient(120deg, #020617, #0f172a, #020617);
@@ -101,9 +103,9 @@
 @keyframes bgMove {
     0% { background-position: 0% 50%; }
     100% { background-position: 100% 50%; }
-}
+} */
 
-/* Floating orbs */
+/* Floating orbs //
 .orb {
     position: absolute;
     width: 300px;
@@ -125,9 +127,9 @@
 @keyframes float {
     from { transform: translateY(0); }
     to { transform: translateY(-120px); }
-}
+} */
 
-/* Glass card */
+/* Glass card //
 .glass-card {
     width: 300px;
     height: 220px;
@@ -166,4 +168,4 @@
 
 .glass-card p {
     color: #cbd5f5;
-}
+} */
